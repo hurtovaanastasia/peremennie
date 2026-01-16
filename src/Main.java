@@ -21,8 +21,8 @@ void main() {
     }
     System.out.println("Целочисленный результат выражения a/b = " + (a/b));
     System.out.println("Результат выражения a/b = " + ((double) a /b) + " (с плавающей точкой)");
-    System.out.println("Результат выражения a/b = " + Math.ceilDiv(a,b) + " (округленный в большую сторону)");
-    System.out.println("Результат выражения a/b = " + Math.floorDiv(a,b) + " (округленный в меньшую сторону)");
+    System.out.println("Результат выражения a/b = " + Math.ceil((double)a/b) + " (округленный в большую сторону)");
+    System.out.println("Результат выражения a/b = " + Math.floor((double)a/b) + " (округленный в меньшую сторону)");
     System.out.println("Результат выражения a/b = " + Math.round((double)a/b) + " (округленный математическим округлением)");
     System.out.println("Остаток выражения b/c = " + (b%c));
     System.out.println("Наименьшее число из a и b " + Math.min(a,b));
